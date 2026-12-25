@@ -691,3 +691,142 @@ object-fit: cover;
   background-color: #FFFFFF;
   border: none;
 }
+.box.box80 {
+  background-color: #FFFFFF;
+  padding: 120px 0;
+}
+.box.box80 .container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+}
+.box.box81 {
+  max-width: 1240px;
+  text-align: center;
+  margin: 0 auto 64px;
+}
+.learn-title {
+  max-width: 1240px;
+  font-family: Georgia, serif;
+  font-size: 44px;
+  font-weight: 700;
+  color: #1B3764;
+  margin: 0 auto 14px;
+}
+.box.box82 {
+  max-width: 55px;
+  width: 100%;
+  height: 3px;
+  background-color: #FFCA42;
+  margin: 0 auto;
+}
+.box.box83 {
+  max-width: 1240px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 64px;
+}
+.box.box84 {
+  flex: 1 1 0;
+  max-width: 636px;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.box.box85,
+.box.box87,
+.box.box89,
+.box.box91 {
+  flex: 1 1 280px;
+  max-width: 303px;
+  min-width: 0;
+  background-color: #F4F8FF;
+  padding: 36px 32px;
+}
+.box.box86,
+.box.box88,
+.box.box90,
+.box.box92 {
+  max-width: 56px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #FFCA42;
+  color: #1B3764;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.learn-text {
+  max-width: 240px;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #1B3764;
+}
+.box.box83 {
+  max-width: 1240px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+}
+.box.box84 {
+  flex: 0 0 640px;
+  max-width: 640px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 28px;
+}
+.box.box85,
+.box.box87,
+.box.box89,
+.box.box91 {
+  flex: 0 0 306px;
+  max-width: 306px;
+  width: 100%;
+  background-color: #F4F8FF;
+  padding: 36px 30px;
+}
+.box.box93 {
+  position: relative;
+  flex: 0 0 540px;
+  max-width: 540px;
+  width: 100%;
+  padding-right: 26px;
+  padding-bottom: 26px;
+}
+.box.box94 {
+  position: absolute;
+  top: 32px;
+  right: 0;
+  bottom: 0;
+  left: 32px;
+  max-width: 508px;
+  border: 8px solid #FFCA42;
+  z-index: 0;
+}
+.box.box95 {
+  position: relative;
+  z-index: 1;
+  max-width: 514px;
+  width: 100%;
+  height: 580px;
+  background-color: #DCE5F2;
+  overflow: hidden;
+}
+.box.box95 img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
