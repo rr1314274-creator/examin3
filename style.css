@@ -1376,6 +1376,39 @@ object-fit: cover;
 .box.box148:hover {
   background-color: #152B50;
 }
+.box.box137,
+.box.box142,
+.box.box148,
+.box.box137:hover,
+.box.box142:hover,
+.box.box148:hover,
+.box.box137:active,
+.box.box142:active,
+.box.box148:active,
+.box.box137:focus,
+.box.box142:focus,
+.box.box148:focus,
+.box.box137:focus-visible,
+.box.box142:focus-visible,
+.box.box148:focus-visible {
+  max-width: 388px;
+  background-color: #1B3764;
+  background-image: none;
+  color: #FFFFFF;
+  transform: none;
+  box-shadow: none;
+  outline: none;
+}
+.box.box137 img:hover,
+.box.box142 img:hover,
+.box.box148 img:hover,
+.box.box139:hover,
+.box.box144:hover,
+.box.box150:hover {
+  transform: none;
+  box-shadow: none;
+  opacity: 1;
+}
 .box.box138,
 .box.box143,
 .box.box149 {
@@ -1544,6 +1577,7 @@ object-fit: cover;
   justify-content: space-between;
   gap: 16px;
 }
+
 .article-readmore {
   color: #1B3764;
   font-family: Georgia, serif;
