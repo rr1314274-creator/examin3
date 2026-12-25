@@ -387,3 +387,137 @@ object-fit: cover;
   padding: 15px 42px;
   font-weight: 700;
 }
+
+.box.box40 {
+  background-color: #F4F8FF;
+  padding: 120px 0;
+}
+
+.box.box40 .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 72px;
+}
+
+.box.box41 {
+  position: relative;
+  flex: 0 0 510px;
+  min-width: 0;
+  padding-right: 28px;
+  padding-bottom: 28px;
+}
+
+.box.box42 {
+  position: absolute;
+  top: 28px;
+  right: 0;
+  bottom: 0;
+  left: 28px;
+  border: 8px solid #FFCA42;
+}
+
+.box.box43 {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 580px;
+  background-color: #DCE5F2;
+  overflow: hidden;
+}
+
+.box.box43 img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.box.box44 {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.about-title {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #1B3764;
+  margin-bottom: 14px;
+}
+
+.box.box45 {
+  width: 55px;
+  height: 3px;
+  background-color: #FFCA42;
+  margin-bottom: 26px;
+}
+
+.about-desc {
+  color: #6A7B92;
+  font-size: 18px;
+  line-height: 1.75;
+  margin-bottom: 34px;
+}
+
+.box.box46 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 38px;
+}
+
+.box.box47,
+.box.box48,
+.box.box49 {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.stat-num {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  font-weight: 700;
+  color: #1B3764;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+.stat-label {
+  color: #6A7B92;
+  font-size: 16px;
+}
+.box.box50 {
+  background-color: #1B3764;
+  color: #FFFFFF;
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.box.box51 {
+  width: 104px;
+  height: 104px;
+  background-color: #FFFFFF;
+  color: #1B3764;
+  flex: 0 0 104px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+}
+.box.box52 {
+  min-width: 0;
+}
+.author-name {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #FFCA42;
+  margin-bottom: 8px;
+}
+.author-contact {
+  font-size: 15px;
+  color: #DCE5F2;
+  line-height: 1.65;
+}
