@@ -1174,6 +1174,27 @@ object-fit: cover;
   outline: 2px solid #1B3764;
   outline-offset: 2px;
 }
+.chapter-link,
+.chapter-link:hover,
+.chapter-link:active,
+.chapter-link:focus,
+.chapter-link:focus-visible,
+.chapter-link:visited {
+  max-width: 160px;
+  color: #1B3764;
+  background-color: transparent;
+  text-decoration: underline;
+  outline: none;
+  box-shadow: none;
+  transform: none;
+}
+.box.box120 .chapter-link,
+.box.box120 .chapter-link:hover,
+.box.box120 .chapter-link:active,
+.box.box120 .chapter-link:focus-visible {
+  color: #1B3764;
+  background-color: transparent;
+}
 .box.box100 {
   background-color: #F4F8FF;
   padding: 120px 0;
